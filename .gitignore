@@ -1,0 +1,14 @@
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+managed_components/
+assets/local/*
+!assets/local/.gitkeep
+main/generated_sprites.h
+main/generated_assets.h
+main/local_secrets.h
+MoonLight Valley/
+.DS_Store
+__pycache__/
+*.pyc
